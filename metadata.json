@@ -1,0 +1,5 @@
+{
+  "name": "Lumina 智能相册管理",
+  "description": "一个智能化的本地照片管理系统，支持人脸识别、语义搜索以及基于 Gemini Vision 的 AI 成长画册生成。",
+  "requestFramePermissions": []
+}
